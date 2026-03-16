@@ -97,6 +97,12 @@ vamos realizar as seguintes alterações no arquivo `/etc/ssh/sshd_config` do se
 * `X11Forwarding no`: Impede redirecionamento gráfico via SSH.
 *  Vamos adicionar uma tag no final do arquivo  `AuthenticationMethods publickey `: Isso define que o método de acesso seja via chave SSH 
 
+Após todas as alterações reinicie o SSH:
+```
+sudo systemctl restart ssh
+```
+
+
 **ATENÇÂO:** remova o "#" na frente das tags que fizemos alterações para elas funcionarem, pois o "#" faz com elas fiquem como comentários.
 
 ### 5. Validação de Segurança
